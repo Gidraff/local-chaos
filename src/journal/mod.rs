@@ -1,0 +1,1 @@
+//! Rollback journal persistence boundary.
